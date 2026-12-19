@@ -90,9 +90,8 @@ The `bookings` table stores ticket booking records and connects users with event
 | User → Events | 1:N | N:1 | An organizer can create zero or more events. Each event belongs to one organizer. |
 | User → Bookings | 1:N | N:1 | A user can make zero or more bookings. Each booking belongs to one user. |
 | Event → Bookings | 1:N | N:1 | An event can receive zero or more bookings. Each booking belongs to one event. |
-| Users ↔ Events | M:N | M:N | A user can attend many events, and an event can have many attendees. The bookings table manages this relationship. |
 
-The `bookings` table acts as an associative table between `users` and `events`, resolving their many-to-many attendance relationship.
+
 
 ---
 
