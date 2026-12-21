@@ -109,7 +109,7 @@ The ERD contains three tables: `users`, `events`, and `bookings`, with their pri
 
 All four PostgreSQL queries are included in the `queries.sql` file in the required order. Each query is labelled with a comment.
 
-### Query 1: INNER JOIN – Booking History
+### Query 1: INNER JOIN - Booking History
 
 **Requirement:**
 
@@ -125,7 +125,7 @@ Both confirmed and cancelled bookings are included because no status filter is a
 
 The results are ordered by booking ID in ascending order.
 
-### Query 2: NOT EXISTS – Events with No Booking History
+### Query 2: NOT EXISTS - Events with No Booking History
 
 **Requirement:**
 
@@ -141,7 +141,7 @@ Cancelled bookings are also considered booking history. Therefore, an event with
 
 The results are ordered by event ID in ascending order.
 
-### Query 3: WHERE – Available Tech Events
+### Query 3: WHERE - Available Tech Events
 
 **Requirement:**
 
@@ -159,7 +159,7 @@ The specified cutoff is inclusive, meaning an event starting exactly at that tim
 
 The results are sorted by event date and then event ID, both in ascending order.
 
-### Query 4: GROUP BY and HAVING – Ticket Sales and Revenue
+### Query 4: GROUP BY & HAVING - Ticket Sales and Revenue
 
 **Requirement:**
 
